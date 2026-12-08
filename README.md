@@ -22,3 +22,13 @@
 
 **Personal/Sensitive Fields:** The dataset contains demographic information such as age, gender, education level, and income quintile. 
 **Data Protection:** While the data is already anonymized by the World Bank, I will ensure no individual can be identified in this analysis. I will not attempt to re-identify any respondents. All analysis will be done on aggregated data (e.g., calculating the average across a country or region) rather than looking at specific individuals. This complies with the Kenya Data Protection Act 2019 and general ethical data practices.
+
+## 📊 Final Deliverables
+*   **Looker Studio Dashboard:** [https://datastudio.google.com/reporting/08d716eb-cb31-4777-a51b-ba11dfae276c]
+*   **Presentation Slides:** [slides.pdf](./slides.pdf)
+*   **Executive Summary:** [reports/executive_summary.md](./reports/executive_summary.md)
+*   **Stakeholder Data (Excel/CSV):** [reports/stakeholder_summary.csv](./reports/stakeholder_summary.csv)
+*   **Jupyter Notebooks:** 
+    *   [01_cleaning.ipynb](./notebooks/01_cleaning.ipynb)
+    *   [02_eda.ipynb](./notebooks/02_eda.ipynb)
+    *   [03_analysis.ipynb](./notebooks/03_analysis.ipynb)
