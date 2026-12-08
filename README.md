@@ -32,3 +32,5 @@
     *   [01_cleaning.ipynb](./notebooks/01_cleaning.ipynb)
     *   [02_eda.ipynb](./notebooks/02_eda.ipynb)
     *   [03_analysis.ipynb](./notebooks/03_analysis.ipynb)
+    *   ## 5. Headline Recommendation
+Based on the data, there is a statistically significant gender gap in mobile money adoption. I recommend the stakeholder launch targeted onboarding campaigns specifically for women in developing economies, and introduce gamified micro-savings features to capture the high-adoption youth demographic (ages 15-24).
